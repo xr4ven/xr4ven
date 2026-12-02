@@ -72,7 +72,7 @@ Founder & CEO of **[ATASOFT](https://github.com/atasoftofficial)**. Architecting
 
 <div align="center">
   <a href="https://guns.lol/xr4ven" target="_blank">
-    <img src="https://img.shields.io/badge/Guns.lol-x4ven-00e5ff?style=for-the-badge&logo=linktree&logoColor=black" />
+    <img src="https://img.shields.io/badge/Guns.lol-xr4ven-00e5ff?style=for-the-badge&logo=linktree&logoColor=black" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/xr4ven">
